@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "sources": {
     "ipv6": "https://www.iodata.jp/pio/io/network/ipv6.htm",
-    "ipv6AsOf": "2026年12月1日現在",
+    "ipv6AsOf": "2026年12月4日現在",
     "mesh": "https://www.iodata.jp/pio/io/network/mesh.htm"
   },
   "products": [
@@ -75,7 +75,7 @@
         "ocnvc": "ok",
         "xpass": "ok",
         "v6connect": "ok",
-        "v6connect_fixed": "ok",
+        "v6connect_fixed": "plan",
         "ocx": "plan"
       },
       "features": [
@@ -160,7 +160,7 @@
         "ocnvc": "ok",
         "xpass": "ok",
         "v6connect": "ok",
-        "v6connect_fixed": "ok",
+        "v6connect_fixed": "plan",
         "ocx": "ok"
       },
       "features": [
@@ -245,7 +245,7 @@
         "ocnvc": "ok",
         "xpass": "ok",
         "v6connect": "ok",
-        "v6connect_fixed": "ok",
+        "v6connect_fixed": "plan",
         "ocx": "ok"
       },
       "features": [
